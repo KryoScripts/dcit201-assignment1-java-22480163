@@ -1,4 +1,4 @@
-# dcit201-assignment1-java--22480163-
+# dcit201-assignment1-java-22480163-
 
 **Name:** Egyir, Samuela Akosua Twumwaa
 
